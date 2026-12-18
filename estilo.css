@@ -65,3 +65,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .notfound p{margin:0;font-size:19px;color:var(--muted)}
 footer a{color:#5E584F}
 .legal .eyebrow,.notfound .eyebrow{color:var(--accent);font-size:13px}
+.notice{display:block;background:var(--accent);color:#F6F3EE;text-decoration:none;text-align:center;padding:12px 24px;font-size:14px;line-height:1.5}
+.notice:hover{color:#fff;background:#6A271C}
+.notice span{font-weight:600;letter-spacing:.04em}
+.press{display:flex;flex-wrap:wrap;gap:64px;padding-top:104px;padding-bottom:40px}
+.press>div:first-child{flex:1 1 260px}
+.press-list{flex:999 1 480px;min-width:0;list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.press-list li{border-bottom:1px solid var(--line)}
+.press-list a{display:flex;flex-direction:column;gap:6px;padding:22px 0;text-decoration:none;color:var(--ink)}
+.press-list a:hover .ttl{color:var(--accent)}
+.press-list .src{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.press-list .ttl{font-family:var(--serif);font-size:24px;line-height:1.3}
