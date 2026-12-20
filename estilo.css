@@ -108,3 +108,17 @@ h2{font-size:34px}
 .contact{padding-top:64px;padding-bottom:72px}
 .mail{font-size:17px;word-break:break-all}
 }
+
+.buy{display:flex;flex-direction:column;gap:22px;margin-top:18px;padding-top:30px;border-top:1px solid #3A3631;scroll-margin-top:24px}
+.buy h3{margin:0;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--bg)}
+.ways{display:flex;flex-wrap:wrap;gap:20px}
+.way{flex:1 1 230px;min-width:0;padding:20px 22px;border:1px solid #3A3631;display:flex;flex-direction:column;gap:8px}
+.way p{margin:0;font-size:15px;line-height:1.6;color:#BDB5A8}
+.way .way-t{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E2C68E}
+.way a{color:var(--bg)}
+.way .isbn{font-size:21px;font-weight:600;color:var(--bg);letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.way .note{font-size:13.5px;color:#9A9286}
+.ficha{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 24px}
+.ficha div{min-width:0}
+.ficha dt{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A9286}
+.ficha dd{margin:3px 0 0;font-size:15px;color:#D8D1C5}
